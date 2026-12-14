@@ -45,3 +45,6 @@ next-env.d.ts
 /release
 /.qa-renders
 /STRATEGY.md
+
+.vercel
+.env*

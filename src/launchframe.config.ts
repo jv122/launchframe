@@ -14,7 +14,7 @@ const brand: Brand = {
   subtitle: "OG, X, GitHub, Product Hunt, LinkedIn and README banners — designed once, exported in seconds.",
   badge: "v1.0",
   url: "launchframe.dev",
-  points: ["npx launchframe export", "8 formats, 8 templates", "Drop-in Next.js routes"],
+  points: ["npm run dev", "8 formats, 8 templates", "Drop-in Next.js routes"],
   statValue: "8×8",
   statLabel: "templates × formats, one config",
   quote: "Shipped my Product Hunt gallery, OG tags and README banner in one sitting.",
